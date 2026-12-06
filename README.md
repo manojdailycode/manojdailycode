@@ -83,6 +83,7 @@
 <!-- START_SECTION:repos -->
 | Project | Description | Tech |
 |---------|-------------|------|
+| [**prisva**](https://github.com/manojdailycode/prisva) | 📦 Open-source Liquid Glass Android media & anime player with libmpv, AniList sync, TMDB metadata, Firebase Cloud sync, and local JSON backup (GPL-3.0). | `Dart` |
 | [**movieultra-website**](https://github.com/manojdailycode/movieultra-website) | 🎬 Description: 🎬 Personal movie, series & anime tracker — offline, fast, no login needed  Website: https://movieultra.vercel.app  Topics (add these): movie-tracker  anime  tmdb  javascript  vercel  webapp | `JavaScript` |
 | [**vibelo-flutter**](https://github.com/manojdailycode/vibelo-flutter) | 📜 No description yet. | `Dart` |
 <!-- END_SECTION:repos -->
